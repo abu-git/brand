@@ -45,7 +45,7 @@ export default function PrivacyPolicy(){
                             <div>
                                 <button className='flex items-center w-1/2 md:w-1/4 cursor-pointer' onClick={() => router.back()}>
                                     <Image
-                                        src='/favicon/christmas/favicon-32x32.png'
+                                        src='/favicon/favicon-32x32.png'
                                         width={35}
                                         height={35}
                                         alt='tunesketch logo'
